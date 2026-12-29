@@ -1,9 +1,9 @@
 # IC 设计词表
 
-本词表共 565 条，以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 发布：须署名，不得用于商业目的，改编后须以相同许可分享。
+本词表共 593 条，以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 发布：须署名，不得用于商业目的，改编后须以相同许可分享。
 
 - **改编的 218 条**：来自 [《IC 設計概論 / Introduction to IC Design》](https://github.com/chenwei810/IC_Design_Introduction)（Copyright (c) 2026 the authors and contributors，CC BY-NC-SA 4.0）的[附錄 A 術語總表](https://github.com/chenwei810/IC_Design_Introduction/blob/d621781e2d5908afdb541466edb5685c2eb0834e/zh-TW/appendix/glossary.md)和[附錄 B 設計現場行話](https://github.com/chenwei810/IC_Design_Introduction/blob/d621781e2d5908afdb541466edb5685c2eb0834e/zh-TW/appendix/jargon.md)。所做修改：合并两个附录；转换为简体中文和大陆常用术语；调整部分说明的措辞；补充少量别称；删去章节栏和例句。
-- **自行撰写的 347 条**：说明为独立撰写，译名采用大陆通行说法。其中 18 条是本项目自行补充的常用词，其余选词时参考了以下来源的术语名称：
+- **自行撰写的 375 条**：说明为独立撰写，译名采用大陆通行说法。其中 46 条是本项目自行补充的常用词，其余选词时参考了以下来源的术语名称：
   - 开放许可的项目文档：[oh](https://github.com/aolofsson/oh/blob/7edfcb5f0506fb854449fbe09598a7ec88bb2067/docs/chip_glossary.md)（MIT）、[SiliconCompiler](https://github.com/siliconcompiler/siliconcompiler/blob/3794279ae18f56b448dad8212430ea2dfa56bdd8/docs/user_guide/glossary.rst)（Apache-2.0）、[SkyWater PDK](https://github.com/google/skywater-pdk/blob/7198cf647113f56041e02abf3eb623692820c5e1/docs/glossary.rst)（Apache-2.0）、[OpenTitan](https://github.com/lowRISC/opentitan/blob/6e706f4e828c8c701a50da8aa7e0d36c07e33929/doc/glossary.md)（Apache-2.0）、[LibreLane](https://github.com/librelane/librelane/blob/cacba4a2c0b0c5a4319753752f88ea6276c0a79f/docs/source/glossary.md)（Apache-2.0）、[cocotb](https://github.com/cocotb/cocotb/blob/38fcee94c8a9034f4b6276ad0401ae286d20d7e8/docs/source/glossary.rst)（BSD-3-Clause）和 [RISC-V Glossary](https://github.com/riscv/riscv-glossary/tree/507d38aef866b74927e0b871373f95cde99c6fa9)（CC BY 4.0）。
   - 政府开放数据：國家教育研究院 [2015] [[電子工程學術名詞](https://data.gov.tw/dataset/15415)]。此開放資料依政府資料開放授權條款 (Open Government Data License) 進行公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之。政府資料開放授權條款：https://data.gov.tw/license
   - 仅参考术语名称、未使用其释义：[jun1okamura 的用語集](https://github.com/jun1okamura/glossary_semiconductor_design_terms_for_beginners)、[PTI](https://www.pti-inc.com/glossary/topics/ic-design-eda/) 和 [Avnet ASIC](https://www.avnet-asic.com/glossary/)。
@@ -28,12 +28,14 @@
 | Analog Front End | 模拟前端 | AFE | 位于传感器或天线与数字电路之间，负责放大、滤波和转换信号的电路 |
 | Analog-to-Digital Converter | 模数转换器 | ADC | 把连续变化的电压转换成数字值的电路 |
 | Annealing | 退火 | — | 加热晶圆，以修复晶格损伤并激活掺杂原子的工艺 |
+| Antenna Diode | 天线二极管 | — | 接在栅极附近的导线上、把制造时积累的电荷泄放到衬底的二极管，用来修复天线违例 |
 | Antenna Effect | 天线效应 | — | 制造时长金属线收集电荷，损伤所连接的栅极 |
 | Application Binary Interface | 应用程序二进制接口 | ABI | 规定编译后的程序如何传递参数、使用寄存器和调用系统服务的约定 |
 | Application-Specific Integrated Circuit | 专用集成电路 | ASIC | 为特定用途设计和制造的芯片 |
 | Arbiter | 仲裁器 | — | 多个请求者争用同一资源时，决定先后顺序的电路 |
 | Architecture Model | 架构模型 | — | 写 RTL 之前，用软件模拟数据流与性能的模型 |
 | Arithmetic Logic Unit | 算术逻辑单元 | ALU | 处理器里执行加减、比较和逻辑运算的电路 |
+| Arrival Time | 到达时间 | — | 信号沿路径实际到达某一点的时刻 |
 | ASIC Design Flow | ASIC 设计流程 | — | 从规格、RTL、验证、综合到物理设计与流片的整套步骤 |
 | Assertion | 断言 | — | 写在设计或测试平台里、永远必须成立的规则 |
 | Asynchronous FIFO | 异步 FIFO | — | 在两个时钟域之间安全传递大量数据的队列 |
@@ -98,8 +100,10 @@
 | Clock Domain Crossing | 跨时钟域 | CDC | 信号从一个时钟域传到另一个时钟域；行话“过 CDC”指跨域信号经过同步器处理 |
 | Clock Gating | 时钟门控 | — | 关掉闲置模块的时钟以节省动态功耗 |
 | Clock Generator | 时钟发生器 | — | 产生芯片所需各种时钟的电路，通常包含 PLL 和分频器 |
+| Clock Latency | 时钟延迟 | — | 时序约束里描述的时钟到达延迟，分为时钟源到定义点的源延迟，以及定义点到触发器的网络延迟 |
 | Clock Skew | 时钟偏斜 | — | 同一个时钟到达不同触发器的时间差 |
 | Clock Tree Synthesis | 时钟树综合 | CTS | 用多级缓冲器把时钟送到每一个触发器 |
+| Clock Uncertainty | 时钟不确定性 | — | 时序分析时为时钟抖动、时钟偏斜和额外余量预留的时间 |
 | Code Coverage | 代码覆盖率 | — | RTL 的每一行与每个分支是否被执行过 |
 | Combinational Logic | 组合逻辑 | — | 输出只由当前输入决定的电路 |
 | Common-Mode Rejection Ratio | 共模抑制比 | CMRR | 差分放大器的差模增益与共模增益之比，越大越能抑制共模干扰 |
@@ -123,6 +127,7 @@
 | Counter | 计数器 | — | 每来一个时钟或事件就改变一次数值的时序电路 |
 | Coupling Capacitance | 耦合电容 | — | 相邻导线之间的寄生电容，是串扰的主要来源 |
 | Covered | 已覆盖 | cover 到（行话） | 覆盖率统计中已经测到 |
+| Covergroup | 覆盖组 | — | SystemVerilog 里定义功能覆盖率采样内容的结构，由多个覆盖点组成 |
 | Critical Dimension | 关键尺寸 | CD | 工艺中需要严格控制的最小图形尺寸 |
 | Critical Path | 关键路径 | — | 延迟最长、决定最高频率的路径 |
 | Crosstalk | 串扰 | — | 相邻导线通过电容互相干扰 |
@@ -160,7 +165,9 @@
 | Doping | 掺杂 | — | 向半导体里加入微量杂质以改变导电特性的做法 |
 | Dot Product | 点积 | — | 两串数字逐项相乘再求和，是神经网络的主要运算 |
 | Double Data Rate | 双倍数据速率 | DDR | 在时钟的上升沿和下降沿都传输数据的方式，常指采用它的 DRAM 接口 |
+| Double Patterning | 双重图形化 | 双重曝光 | 把同一层图形拆到两张掩模上分次成形，以做出更小间距的技术 |
 | Drain-Induced Barrier Lowering | 漏致势垒降低 | DIBL | 漏极电压使源端势垒降低、阈值电压随之下降的短沟道现象 |
+| Driver | 驱动器 | — | 验证平台里把事务转换成引脚信号、送进待测设计的组件；在电路里指驱动导线或负载的逻辑门 |
 | Dry Etching | 干法刻蚀 | — | 用等离子体去除材料的刻蚀方法，方向性好，适合精细图形 |
 | Dual In-line Package | 双列直插封装 | DIP | 两侧各有一排引脚、可以插入电路板通孔的封装 |
 | Dummy Fill | 虚拟填充 | — | 为了让 CMP 磨得均匀而补上的不通电金属图形 |
@@ -184,6 +191,7 @@
 | Embedded System | 嵌入式系统 | — | 装在设备内部、为特定功能服务的计算机系统 |
 | Emulator | 硬件仿真器 | — | 把设计映射到专用硬件上运行的验证设备，速度比软件仿真快得多 |
 | Encoder | 编码器 | — | 把多个输入状态转换成较少位数编码的电路 |
+| Endcap Cell | 端帽单元 | 边界单元 | 放在单元行两端、保护边缘器件并满足工艺规则的单元 |
 | Engineering Change Order | 工程变更指令 | ECO | 直接在网表或版图上做的小幅修改 |
 | Engineering Sample | 工程样品 | ES | 供内部或早期客户评估功能的样品，特性和规格还可能改变 |
 | Epitaxy | 外延 | — | 在单晶衬底上继续生长晶体结构一致的薄膜的工艺 |
@@ -198,6 +206,7 @@
 | Fabless | 无晶圆厂设计公司 | — | 设计芯片、但没有自己工厂的公司 |
 | Fail | 测试失败 | 挂了（行话） | 某个测试没有通过 |
 | Failure Analysis | 失效分析 | FA | 找出芯片失效的位置与原因的工作 |
+| False Path | 伪路径 | — | 电路结构上存在、但不需要满足时序要求的路径，分析时可以排除 |
 | Fan-in | 扇入 | — | 一个逻辑门的输入数量 |
 | Fan-out | 扇出 | — | 一个输出所驱动的输入数量，越大延迟通常越长 |
 | FastSPICE | 快速 SPICE 仿真 | — | 简化器件模型并分割电路求解，牺牲部分精度换取速度的晶体管级仿真 |
@@ -232,9 +241,11 @@
 | Gate-All-Around | 全环绕栅极晶体管 | GAA | 栅极从四面包住沟道的晶体管，在更先进的工艺里接替 FinFET |
 | Gate Array | 门阵列 | GA | 预先做好晶体管阵列，只定制金属层来实现功能的芯片 |
 | Gate Count | 门数 | — | 以 NAND2 等效数量表示的电路大小 |
+| Gate-Level Simulation | 门级仿真 | GLS | 对综合或布线后的网表做的仿真，可以加上 SDF 延迟来检查时序与复位行为 |
 | Gate Oxide | 栅氧化层 | — | 栅极与沟道之间的绝缘薄层 |
 | GDSII | GDSII 版图格式 | GDS | 记录集成电路版图的标准文件格式 |
 | General-Purpose Input/Output | 通用输入输出 | GPIO | 可以由软件设置方向和电平的通用引脚 |
+| Generated Clock | 生成时钟 | — | 由另一个时钟经过分频或倍频产生的时钟，在时序约束里需要单独定义 |
 | Glitch | 毛刺 | — | 组合逻辑因各路径延迟不同而短暂出现的错误脉冲 |
 | Global Routing | 全局布线 | — | 把芯片划分成网格，为每条导线规划大致路径并评估拥塞的步骤 |
 | Graphics Processing Unit | 图形处理器 | GPU | 拥有大量并行运算单元的处理器，用于图形和 AI 计算 |
@@ -242,6 +253,7 @@
 | Ground Bounce | 地弹 | — | 大量输出同时翻转时，地线电感使芯片内部地电位瞬间波动的现象 |
 | Guard Ring | 保护环 | — | 环绕敏感电路或大电流器件的一圈阱或衬底接触，用来隔离噪声并防止闩锁效应 |
 | Half Adder | 半加器 | — | 把两个位相加、输出和与进位的电路 |
+| Halo | 宏单元隔离区 | Keepout Margin | 环绕宏单元、禁止摆放标准单元的区域，会跟着宏单元一起移动 |
 | Handshake | 握手 | — | 先固定数据，再用一个同步过的控制信号通知对方读取的跨时钟域做法 |
 | Hard IP | 硬核 IP | — | 以完成的版图交付、绑定特定工艺的 IP |
 | Hardware Abstraction Layer | 硬件抽象层 | HAL | 把硬件细节包装成统一接口的软件层，上层程序不必了解具体硬件 |
@@ -289,15 +301,18 @@
 | Latch | 锁存器 | — | 时钟在某个电平期间让数据通过的存储单元 |
 | Latch-up | 闩锁效应 | — | CMOS 内部的寄生晶闸管被触发，使电源与地之间持续流过大电流的现象，严重时会烧毁芯片 |
 | Latency | 延迟（周期数） | — | 从数据进入到结果出来所需的时钟周期数 |
+| Launch Edge / Capture Edge | 发射沿／捕获沿 | — | 路径起点触发器送出数据的时钟边沿／终点触发器接收数据的时钟边沿 |
 | Layout | 版图 | — | 芯片每一层实际的几何图形 |
 | Layout Versus Schematic | 版图与原理图一致性检查 | LVS | 确认版图里的电路和网表一致 |
 | Lead Frame | 引线框架 | — | 封装内承载裸片并引出引脚的金属框架 |
 | Leakage Power | 漏电功耗 | — | 晶体管关不紧所消耗的功率 |
 | LEF / DEF | LEF／DEF 文件格式 | — | 描述单元外框与引脚位置／布局与布线结果的文件格式 |
+| Legalization | 布局合法化 | — | 把初步摆放的单元移到合法位置，消除重叠并对齐单元行的步骤 |
 | Level Shifter | 电平转换器 | — | 在不同电压的电源域之间转换信号电平的单元 |
 | Liberty | Liberty 时序库格式 | LIB | 描述标准单元时序、功耗与面积的文件格式 |
 | Linear-Feedback Shift Register | 线性反馈移位寄存器 | LFSR | 把某几位异或后送回输入端的移位寄存器，常用来产生伪随机序列 |
 | Lint | 静态代码检查 | — | 不用仿真就能检查 RTL 写法问题的静态工具 |
+| Lockup Latch | 锁定锁存器 | — | 插在扫描链中不同时钟域之间、防止移位时发生保持时间违例的锁存器 |
 | Logic Analyzer | 逻辑分析仪 | — | 同时采集许多路数字信号、显示时序关系的仪器 |
 | Logic Depth | 逻辑深度 | — | 路径上经过的逻辑门级数 |
 | Logic Gate | 逻辑门 | — | 按固定规则输出 0 或 1 的基本电路 |
@@ -333,12 +348,14 @@
 | MIM / MOM Capacitor | MIM／MOM 电容 | — | 在两层金属板之间夹薄介质做成的电容／利用相邻金属线侧壁做成的电容 |
 | Mode | 模式 | — | 芯片的运行状态，例如正常运算或扫描移位 |
 | Module | 模块 | — | Verilog 描述电路的基本单位 |
+| Monitor | 监视器 | — | 验证平台里只观察接口信号、并转换成事务供检查的组件 |
 | Moore Machine | 摩尔型状态机 | Moore 状态机 | 输出只由当前状态决定的有限状态机 |
 | Moore's Law | 摩尔定律 | — | 芯片上的晶体管数量大约每两年翻一倍的经验规律 |
 | Multi-Chip Module | 多芯片模组 | MCM | 把多颗裸片装在同一块基板上、封装成一个器件 |
 | Multi-Corner Multi-Mode | 多工艺角多模式分析 | MCMM | 在所有模式与工艺角的组合下分析时序 |
 | Multi-Project Wafer | 多项目晶圆 | MPW | 多个设计共用掩模与晶圆流片，分摊费用 |
 | Multi-Threshold CMOS | 多阈值 CMOS | MTCMOS | 同时使用高、低阈值电压的晶体管，兼顾速度与漏电的技术 |
+| Multicycle Path | 多周期路径 | MCP | 设计上允许用多个时钟周期完成的路径，需要在时序约束里声明 |
 | Multiplexer | 多路选择器 | MUX | 根据选择信号让其中一个输入通过的电路 |
 | Multiplier | 乘法器 | — | 计算两数乘积的组合逻辑 |
 | Multiply-Accumulate Unit | 乘累加单元 | MAC | 两数相乘后加进累加器的单元 |
@@ -351,11 +368,13 @@
 | NMOS / PMOS | NMOS／PMOS 晶体管 | — | 栅极为 1 时导通／栅极为 0 时导通的晶体管 |
 | Noise Margin | 噪声容限 | — | 信号受到干扰后，仍能被正确识别为 0 或 1 的电压余量 |
 | Non-blocking Assignment | 非阻塞赋值 | — | Verilog 的 `<=`，所有更新在同一个时间点一起生效 |
+| Non-Default Rule | 非默认布线规则 | NDR | 对时钟等关键导线采用更宽线宽或更大间距的布线规则 |
 | Non-Recurring Engineering | 一次性工程费用 | NRE | 开发一颗芯片时只发生一次的费用，例如设计、掩模与测试开发 |
 | Non-Volatile Memory | 非易失性存储器 | NVM | 断电后仍保留内容的存储器，例如闪存和 OTP |
 | Nonlinear Delay Model | 非线性延迟模型 | NLDM | 用输入转换时间和输出负载查表得到延迟的时序模型 |
 | OASIS | OASIS 版图格式 | — | 比 GDSII 更精简的版图文件格式 |
 | Observability | 可观测性 | — | 从芯片引脚看到内部节点取值的难易程度 |
+| On-Chip Clock Controller | 片上时钟控制器 | OCC | 扫描移位时使用慢速测试时钟、捕获时切换到 PLL 高速时钟脉冲的电路，用于全速测试 |
 | On-Chip Variation | 片上偏差 | OCV | 同一颗芯片上不同位置的器件特性差异 |
 | One-Time Programmable Memory | 一次性可编程存储器 | OTP | 只能写入一次、断电后仍保留内容的存储器，常用来存放校准值、密钥或芯片编号 |
 | Operational Amplifier | 运算放大器 | 运放；Op Amp | 增益很高的差分放大器，配合反馈可以完成放大、积分等功能 |
@@ -390,6 +409,7 @@
 | Pipeline | 流水线 | — | 用触发器把一段长运算切成好几段；行话“切一刀”指插入一级流水线 |
 | Placement | 布局 | — | 决定每一个标准单元位置的步骤 |
 | Placement and Routing | 布局布线 | PnR；P&R；APR | 决定单元位置并用金属导线把它们连接起来的步骤 |
+| Placement Blockage | 布局阻挡 | — | 划定一块区域、禁止或限制在其中摆放标准单元的设置 |
 | Polysilicon | 多晶硅 | poly | 由许多小晶粒组成的硅材料，长期用来制作晶体管的栅极 |
 | Post-Silicon Validation | 硅后验证 | — | 芯片回来后，在真正的芯片上做的验证 |
 | Power Delivery Network | 供电网络 | PDN | 从稳压器经电路板、封装到芯片内部晶体管的整条供电路径 |
@@ -427,6 +447,7 @@
 | Register Transfer Level | 寄存器传输级 | RTL | 以寄存器之间的数据搬移来描述电路的抽象层级 |
 | Regression Test | 回归测试 | regression | 定期重跑所有测试，确认修改没有弄坏原有功能 |
 | Reliability | 可靠性 | — | 芯片在规定条件和寿命期内持续正常工作的能力 |
+| Required Time | 要求时间 | — | 为了满足时序要求，信号必须到达某一点的时限 |
 | Reset | 复位 | — | 让电路回到已知初始状态的信号 |
 | Reset Domain Crossing | 跨复位域 | RDC | 信号从一个复位域传到另一个复位域；两边的异步复位不同时生效时，可能造成亚稳态 |
 | Reset Synchronizer | 复位同步器 | — | 让复位的解除对齐时钟边沿的电路 |
@@ -435,6 +456,7 @@
 | RISC-V | RISC-V 指令集架构 | — | 开放、可免费使用的精简指令集架构 |
 | Root of Trust | 信任根 | RoT | 系统安全的起点，后续的启动验证和密钥保护都以它为依据 |
 | Routing | 布线 | — | 用金属导线连接单元的步骤 |
+| Routing Track | 布线轨道 | Track | 布线时放置导线的等间距参考线，轨道数量决定可用的布线资源 |
 | Sample and Hold | 采样保持电路 | — | 在某一时刻取得模拟电压并保持不变、供 ADC 转换的电路 |
 | Samples Are Back | 样片回片 | — | 第一批芯片送回实验室 |
 | Saturation | 饱和 | — | 溢出时停在最大值或最小值 |
@@ -444,11 +466,13 @@
 | Scanning Electron Microscope | 扫描电子显微镜 | SEM | 用电子束扫描样品表面成像的显微镜，用来观察和测量微小图形 |
 | Schematic | 原理图 | 电路图 | 用符号和连线表示电路结构的图 |
 | Schmitt Trigger | 施密特触发器 | — | 上升与下降的翻转阈值不同的电路，能避免缓慢或带噪声的输入反复翻转 |
+| Scoreboard | 计分板 | — | 验证平台里比较实际输出与预期结果的组件 |
 | Scribe Line | 划片道 | — | 裸片之间留给切割与测试结构的区域 |
-| SDC | SDC 时序约束格式 | — | 常用的时序约束文件格式 |
+| SDC | SDC 时序约束格式 | Synopsys Design Constraints | 常用的时序约束文件格式 |
 | Seal Ring | 密封环 | Edge Seal | 沿着裸片边缘、防止裂纹与湿气进入电路的金属墙 |
 | Semi-Custom Design | 半定制设计 | — | 使用预先设计好的标准单元或门阵列来实现电路的方法 |
 | Sense Amplifier | 灵敏放大器 | — | 把位线上的微小电压差放大成完整逻辑电平的电路 |
+| Sequencer | 序列发生器 | — | UVM 里负责把激励序列依次交给驱动器的组件 |
 | Sequential Logic | 时序逻辑 | — | 含有存储单元、输出也和过去状态有关的电路 |
 | Serial Peripheral Interface | SPI 接口 | SPI | 用时钟、片选和两条数据线连接外设的同步串行接口 |
 | Serializer/Deserializer | 串行器／解串器 | SerDes | 把并行数据转成高速串行数据发送，并在接收端还原的电路 |
@@ -517,16 +541,19 @@
 | Threshold Voltage | 阈值电压 | Vt | 让晶体管导通所需的最低栅极电压 |
 | Through-Silicon Via | 硅通孔 | TSV | 垂直穿过硅片、连接上下两面的导电通孔，用于三维堆叠 |
 | Throughput | 吞吐量 | — | 每个时钟周期能完成的工作量 |
+| Tie Cell | 固定电平单元 | Tie-High；Tie-Low | 输出固定为 1 或 0 的单元，代替把栅极直接接到电源或地的做法，以保护栅氧化层 |
 | Time-Dependent Dielectric Breakdown | 经时介质击穿 | TDDB | 绝缘层长期承受电场后逐渐损坏、最终导通的老化现象 |
 | Timing Closure | 时序收敛 | 收 timing（行话） | 反复修正，直到没有时序违例 |
 | Timing Constraints | 时序约束 | — | 描述时钟与输入输出时序要求的设置 |
 | Timing Corner | 时序角 | — | 做时序分析时选用的一组工艺、电压、温度与互连线条件 |
+| Timing Path | 时序路径 | — | 从触发器时钟端或输入端口出发、经过组合逻辑、到触发器数据端或输出端口为止的路径 |
 | Toggle Rate | 翻转率 | — | 信号翻转的频繁程度，用来估算功耗 |
 | Tool Command Language | Tcl 语言 | Tcl | EDA 工具普遍支持的脚本语言 |
 | Top-Down Design | 自顶向下设计 | — | 先确定系统规格与架构，再逐层细化到模块和电路的方法 |
 | Total Negative Slack | 总负时序裕量 | TNS | 所有违例路径的负 slack 总和 |
 | Transistor | 晶体管 | — | 用一个端子的电压或电流控制另外两端电流的半导体器件 |
 | Transition Fault | 跳变故障 | — | 信号在一个时钟周期内来不及改变的故障模型 |
+| Transition Time | 转换时间 | Slew | 信号在高低电平之间切换所花的时间，过长会增加延迟和功耗 |
 | Translation Lookaside Buffer | 转译后备缓冲器 | TLB；快表 | 缓存虚拟地址与物理地址对应关系、加快地址转换的小型存储器 |
 | Transmission Gate | 传输门 | — | 由 NMOS 与 PMOS 并联而成的开关，可以完整传递 0 和 1 |
 | Tri-State Buffer | 三态缓冲器 | — | 除了 0 和 1，还能输出高阻态的缓冲器，让多个电路共用一条线 |
@@ -554,6 +581,7 @@
 | VHSIC Hardware Description Language | VHDL 语言 | VHDL | 与 Verilog 并列的常用硬件描述语言（IEEE 1076） |
 | Via | 通孔 | — | 连接上下两层金属的金属孔 |
 | Violation | 违例 | — | 检查中不符合要求的项目，例如 setup 违例 |
+| Virtual Clock | 虚拟时钟 | — | 不对应设计里任何引脚、只用来描述外部接口时序的时钟 |
 | Virtual Prototype | 虚拟原型 | — | 用软件模型模拟整颗芯片，让软件团队在芯片完成前就能开始开发 |
 | Voltage-Controlled Oscillator | 压控振荡器 | VCO | 输出频率随控制电压改变的振荡电路，是锁相环的核心 |
 | Wafer | 晶圆 | — | 用来制造芯片的圆形半导体薄片，一片上可以做出许多裸片 |
