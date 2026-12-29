@@ -1,9 +1,9 @@
 # IC 设计词表
 
-本词表共 547 条，以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 发布：须署名，不得用于商业目的，改编后须以相同许可分享。
+本词表共 565 条，以 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 发布：须署名，不得用于商业目的，改编后须以相同许可分享。
 
 - **改编的 218 条**：来自 [《IC 設計概論 / Introduction to IC Design》](https://github.com/chenwei810/IC_Design_Introduction)（Copyright (c) 2026 the authors and contributors，CC BY-NC-SA 4.0）的[附錄 A 術語總表](https://github.com/chenwei810/IC_Design_Introduction/blob/d621781e2d5908afdb541466edb5685c2eb0834e/zh-TW/appendix/glossary.md)和[附錄 B 設計現場行話](https://github.com/chenwei810/IC_Design_Introduction/blob/d621781e2d5908afdb541466edb5685c2eb0834e/zh-TW/appendix/jargon.md)。所做修改：合并两个附录；转换为简体中文和大陆常用术语；调整部分说明的措辞；补充少量别称；删去章节栏和例句。
-- **自行撰写的 329 条**：说明为独立撰写，译名采用大陆通行说法。选词时参考了以下来源的术语名称：
+- **自行撰写的 347 条**：说明为独立撰写，译名采用大陆通行说法。其中 18 条是本项目自行补充的常用词，其余选词时参考了以下来源的术语名称：
   - 开放许可的项目文档：[oh](https://github.com/aolofsson/oh/blob/7edfcb5f0506fb854449fbe09598a7ec88bb2067/docs/chip_glossary.md)（MIT）、[SiliconCompiler](https://github.com/siliconcompiler/siliconcompiler/blob/3794279ae18f56b448dad8212430ea2dfa56bdd8/docs/user_guide/glossary.rst)（Apache-2.0）、[SkyWater PDK](https://github.com/google/skywater-pdk/blob/7198cf647113f56041e02abf3eb623692820c5e1/docs/glossary.rst)（Apache-2.0）、[OpenTitan](https://github.com/lowRISC/opentitan/blob/6e706f4e828c8c701a50da8aa7e0d36c07e33929/doc/glossary.md)（Apache-2.0）、[LibreLane](https://github.com/librelane/librelane/blob/cacba4a2c0b0c5a4319753752f88ea6276c0a79f/docs/source/glossary.md)（Apache-2.0）、[cocotb](https://github.com/cocotb/cocotb/blob/38fcee94c8a9034f4b6276ad0401ae286d20d7e8/docs/source/glossary.rst)（BSD-3-Clause）和 [RISC-V Glossary](https://github.com/riscv/riscv-glossary/tree/507d38aef866b74927e0b871373f95cde99c6fa9)（CC BY 4.0）。
   - 政府开放数据：國家教育研究院 [2015] [[電子工程學術名詞](https://data.gov.tw/dataset/15415)]。此開放資料依政府資料開放授權條款 (Open Government Data License) 進行公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之。政府資料開放授權條款：https://data.gov.tw/license
   - 仅参考术语名称、未使用其释义：[jun1okamura 的用語集](https://github.com/jun1okamura/glossary_semiconductor_design_terms_for_beginners)、[PTI](https://www.pti-inc.com/glossary/topics/ic-design-eda/) 和 [Avnet ASIC](https://www.avnet-asic.com/glossary/)。
@@ -48,6 +48,7 @@
 | Ball Grid Array | 球栅阵列封装 | BGA | 用底部阵列排列的焊球作为引脚的封装，可以容纳大量引脚 |
 | Bandgap Reference | 带隙基准 | BGR | 输出几乎不随温度和电源电压变化的基准电压的电路 |
 | Bandwidth | 带宽 | — | 单位时间内能传输的数据量；在模拟电路里指能正常处理的频率范围 |
+| Barrel Shifter | 桶形移位器 | — | 用多级多路选择器一次移动任意位数的组合电路 |
 | Baud Rate | 波特率 | — | 每秒传输的符号数；在 UART 里等于每秒传输的位数 |
 | Behavioral Model | 行为级模型 | — | 只描述功能和外部表现、不描述具体电路结构的模型 |
 | BiCMOS | BiCMOS 工艺 | — | 在同一颗芯片上同时制作双极型晶体管与 CMOS 的工艺 |
@@ -60,6 +61,7 @@
 | Body Effect | 体效应 | — | 源极与衬底之间的电压改变晶体管阈值电压的现象 |
 | Bond Pad | 焊盘 | Pad | 芯片上与封装连接的金属触点 |
 | Boolean Algebra | 布尔代数 | — | 只用真和假两种取值做运算的代数，是化简组合逻辑的基础 |
+| Booth Algorithm | 布斯算法 | Booth 编码 | 对乘数重新编码、减少部分积数量的乘法方法 |
 | Boundary Scan | 边界扫描 | — | 在每个 I/O 旁加入扫描单元，通过 JTAG 检查电路板连线的方法 |
 | Bring-up | 点亮 | — | 芯片第一次回来时，依次通电并确认基本功能 |
 | Buffer | 缓冲器 | — | 增强信号驱动能力或增加延迟的单元 |
@@ -83,6 +85,7 @@
 | Chemical Mechanical Polishing | 化学机械抛光 | CMP | 用化学反应配合机械研磨，把晶圆表面磨平的工艺 |
 | Chemical Vapor Deposition | 化学气相沉积 | CVD | 让气体在晶圆表面发生反应、生成薄膜的工艺 |
 | Chip Scale Package | 芯片级封装 | CSP | 封装面积只比裸片略大（一般不超过 1.2 倍）的小型封装 |
+| Chiplet | 芯粒 | 小芯片 | 从大芯片拆分出来的功能裸片，多颗芯粒通过先进封装组成完整系统 |
 | Chisel | Chisel 语言 | — | 嵌入在 Scala 里的硬件构造语言，可以生成 Verilog |
 | Circuit Description Language | CDL 网表格式 | CDL | 语法接近 SPICE 的晶体管级网表格式，常作为 LVS 的原理图侧输入 |
 | Clean | 无违例 | — | 检查完全没有违例，例如“LVS clean” |
@@ -138,10 +141,12 @@
 | Delta-Sigma Modulator | ΔΣ 调制器 | DSM；Sigma-Delta Modulator | 用过采样和噪声整形把量化噪声推到高频的电路，常用于高精度 ADC |
 | Design for Manufacturability | 可制造性设计 | DFM | 在设计阶段调整版图，降低制造波动对良率的影响 |
 | Design for Test | 可测性设计 | DFT | 在设计阶段加入让芯片容易被测试的电路 |
+| Design Reuse | 设计复用 | — | 在新项目里使用已经验证过的模块或 IP，以缩短开发时间的做法 |
 | Design Rule | 设计规则 | — | 晶圆厂规定的几何限制，例如最小线宽与最小间距 |
 | Design Rule Check | 设计规则检查 | DRC | 确认版图符合设计规则 |
 | Design Technology Co-Optimization | 设计工艺协同优化 | DTCO | 工艺开发与单元、版图设计同时调整，一起改善 PPA 与成本的做法 |
 | Design Under Test | 待测设计 | DUT | 被测试平台测试的设计 |
+| Detailed Routing | 详细布线 | — | 在全局布线的基础上，决定每条导线的具体轨道、金属层和通孔位置的步骤 |
 | Dicing | 划片 | — | 沿划片道把晶圆切成一颗颗裸片的步骤 |
 | Die | 裸片 | — | 晶圆上一个个相同的电路单元 |
 | Differential Pair | 差分对 | — | 由两个对称的晶体管组成、放大两个输入之差的电路；也指传输差分信号的一对导线 |
@@ -170,10 +175,12 @@
 | Effective Current Source Model | 有效电流源模型 | ECSM | 与 CCS 用途相同、以电流源方式描述单元驱动特性的另一种时序模型 |
 | Elaboration | 展开 | — | 工具解析模块实例、参数和生成语句，建立完整设计层次的步骤 |
 | Electrical Rule Check | 电气规则检查 | ERC | 检查版图或电路里的电气连接错误，例如悬空的栅极和接错的阱电位 |
+| Electrically Erasable Programmable Read-Only Memory | 电可擦除可编程只读存储器 | EEPROM | 可以按字节电擦写、断电后仍保留内容的存储器，常用来存放少量配置数据 |
 | Electromagnetic Interference | 电磁干扰 | EMI | 电路发出或受到的电磁能量，影响其他设备或自身正常工作的现象 |
 | Electromigration | 电迁移 | EM | 电流长期推动金属原子，造成导线断裂 |
 | Electronic Design Automation | 电子设计自动化 | EDA | 设计芯片用的软件工具 |
 | Electrostatic Discharge | 静电放电 | ESD | 带电的人或物体接触芯片时的瞬间放电，可能击穿栅氧化层，因此 I/O 附近需要放置保护电路 |
+| Elmore Delay | Elmore 延迟 | — | 把每段电阻与其下游电容相乘再求和，用来估算 RC 导线延迟的方法 |
 | Embedded System | 嵌入式系统 | — | 装在设备内部、为特定功能服务的计算机系统 |
 | Emulator | 硬件仿真器 | — | 把设计映射到专用硬件上运行的验证设备，速度比软件仿真快得多 |
 | Encoder | 编码器 | — | 把多个输入状态转换成较少位数编码的电路 |
@@ -229,6 +236,7 @@
 | GDSII | GDSII 版图格式 | GDS | 记录集成电路版图的标准文件格式 |
 | General-Purpose Input/Output | 通用输入输出 | GPIO | 可以由软件设置方向和电平的通用引脚 |
 | Glitch | 毛刺 | — | 组合逻辑因各路径延迟不同而短暂出现的错误脉冲 |
+| Global Routing | 全局布线 | — | 把芯片划分成网格，为每条导线规划大致路径并评估拥塞的步骤 |
 | Graphics Processing Unit | 图形处理器 | GPU | 拥有大量并行运算单元的处理器，用于图形和 AI 计算 |
 | Gray Code | 格雷码 | — | 相邻数值只有一位不同的编码，常用来跨时钟域传递异步 FIFO 的指针 |
 | Ground Bounce | 地弹 | — | 大量输出同时翻转时，地线电感使芯片内部地电位瞬间波动的现象 |
@@ -243,6 +251,7 @@
 | Hardware Thread | 硬件线程 | Hart（RISC-V 用语） | 处理器里能独立取指并执行指令的硬件单位 |
 | Hazard | 冒险 | — | 组合逻辑可能产生毛刺的情形；在流水线处理器里指相邻指令之间的冲突 |
 | Heat Sink | 散热片 | — | 贴在封装上、帮助把热量散到空气中的金属件 |
+| Hierarchical Design | 层次化设计 | — | 把大型芯片分成多个模块分别实现，再在顶层组装的方法 |
 | Hierarchy | 层次结构 | — | 模块一层包一层的结构 |
 | High Bandwidth Memory | 高带宽存储器 | HBM | 把多颗 DRAM 裸片垂直堆叠、以很宽的接口连接处理器的存储器 |
 | High-k Dielectric | 高 K 介质 | High-k | 介电常数高的绝缘材料，用作栅介质时可以做得较厚，从而减少漏电 |
@@ -295,11 +304,13 @@
 | Logic Synthesis | 逻辑综合 | — | 把 RTL 转成由标准单元组成的网表 |
 | Logical Effort | 逻辑努力 | — | 根据逻辑门的结构与负载快速估算延迟、决定门尺寸的方法 |
 | Look-Up Table | 查找表 | LUT | 预先存好结果、用输入当地址直接读出的电路，FPGA 用它实现组合逻辑 |
+| Loop Filter | 环路滤波器 | — | 锁相环里滤除高频成分、为压控振荡器提供平稳控制电压的电路 |
 | Low-Dropout Regulator | 低压差线性稳压器 | LDO | 输入只需略高于输出就能稳压的线性电源电路 |
 | Low-k Dielectric | 低 K 介质 | Low-k | 介电常数低的绝缘材料，填在导线之间可以减少寄生电容 |
 | Low-Power Design | 低功耗设计 | — | 用时钟门控、电源门控、多电压等手段降低功耗的设计方法 |
 | Low-Voltage Differential Signaling | 低压差分信号 | LVDS | 用一对导线上的小幅电压差传输数据的高速接口标准 |
 | Macro | 宏单元 | — | 形状固定的大模块，例如 SRAM 与 PLL |
+| Magnetoresistive Random-Access Memory | 磁阻随机存取存储器 | MRAM | 用磁性材料的电阻变化存储数据、断电后仍保留内容的存储器 |
 | March Test | March 算法 | — | 依次走过每个地址读写的存储器测试方法 |
 | Mask Data Preparation | 掩模数据准备 | — | 流片后把 GDS 转成掩模用的数据，包括 OPC |
 | Mask / Reticle | 光掩模 | — | 带有一层电路图形的石英板 |
@@ -388,6 +399,7 @@
 | Power Integrity | 电源完整性 | PI | 供电电压在负载变化时仍保持在允许范围内的程度 |
 | Power-On Reset | 上电复位 | POR | 电源达到稳定之前让芯片保持复位状态的电路 |
 | Power Ring / Power Stripe | 电源环／电源条 | — | 环绕内核的粗电源线／上层金属平行的电源线 |
+| Power Supply Rejection Ratio | 电源抑制比 | PSRR | 衡量电路抑制电源波动、使其不影响输出的能力，数值越大越好 |
 | Printed Circuit Board | 印制电路板 | PCB | 承载并连接芯片与其他元器件的板子 |
 | Priority Encoder | 优先编码器 | — | 多个输入同时有效时，只输出优先级最高者编号的电路 |
 | Probe Card | 探针卡 | — | 晶圆测试时用许多细针接触焊盘、连接测试机与裸片的装置 |
@@ -402,6 +414,7 @@
 | Quad Flat Package | 方形扁平封装 | QFP | 四边都有外伸引脚的扁平封装 |
 | Quad Serial Peripheral Interface | 四线 SPI 接口 | QSPI | 把 SPI 的数据线增加到四条以提高速度，常用来连接外部 Flash |
 | Quantization | 量化 | — | 把浮点数换成位数较少的整数来计算 |
+| Race Condition | 竞争条件 | 竞争 | 结果取决于多个信号或进程先后顺序的情形，例如仿真里同一时刻的读写次序不确定 |
 | Radiation Hardening | 抗辐射加固 | — | 让芯片能在太空等辐射环境下正常工作的设计或工艺方法 |
 | Random Seed | 随机种子 | seed | 决定随机测试输入的初始值，用来复现测试 |
 | Read-Only Memory | 只读存储器 | ROM | 正常工作时只能读取、断电后仍保留内容的存储器，常用来存放启动代码 |
@@ -429,10 +442,12 @@
 | Scan Compression | 扫描压缩 | — | 用少数引脚驱动大量扫描链的电路 |
 | Scan Flip-Flop | 扫描触发器 | — | 前面多了一个多路选择器、可以串进扫描链的触发器 |
 | Scanning Electron Microscope | 扫描电子显微镜 | SEM | 用电子束扫描样品表面成像的显微镜，用来观察和测量微小图形 |
+| Schematic | 原理图 | 电路图 | 用符号和连线表示电路结构的图 |
 | Schmitt Trigger | 施密特触发器 | — | 上升与下降的翻转阈值不同的电路，能避免缓慢或带噪声的输入反复翻转 |
 | Scribe Line | 划片道 | — | 裸片之间留给切割与测试结构的区域 |
 | SDC | SDC 时序约束格式 | — | 常用的时序约束文件格式 |
 | Seal Ring | 密封环 | Edge Seal | 沿着裸片边缘、防止裂纹与湿气进入电路的金属墙 |
+| Semi-Custom Design | 半定制设计 | — | 使用预先设计好的标准单元或门阵列来实现电路的方法 |
 | Sense Amplifier | 灵敏放大器 | — | 把位线上的微小电压差放大成完整逻辑电平的电路 |
 | Sequential Logic | 时序逻辑 | — | 含有存储单元、输出也和过去状态有关的电路 |
 | Serial Peripheral Interface | SPI 接口 | SPI | 用时钟、片选和两条数据线连接外设的同步串行接口 |
@@ -488,6 +503,7 @@
 | System in Package | 系统级封装 | SiP | 把多颗不同功能的裸片和元器件装进同一个封装、组成完整系统的做法 |
 | System on Chip | 片上系统 | SoC | 把处理器、存储器、接口等整合在一起的单颗芯片 |
 | SystemC | SystemC 语言 | — | 以 C++ 类库形式提供的系统级建模与仿真语言（IEEE 1666） |
+| SystemVerilog Assertions | SystemVerilog 断言 | SVA | SystemVerilog 里用来描述和检查信号时序关系的断言语法 |
 | Tap Cell | 阱接触单元 | — | 只含阱接触和衬底接触、没有逻辑功能的单元；很多单元库的标准单元自身不带这些接触，需要按设计规则另外插入 |
 | Tape-out | 流片 | TO | 把签核完成的设计正式交给晶圆厂 |
 | Technology Computer-Aided Design | 半导体工艺与器件仿真 | TCAD | 用物理模型计算半导体工艺结果和器件特性的软件与方法 |
@@ -507,6 +523,7 @@
 | Timing Corner | 时序角 | — | 做时序分析时选用的一组工艺、电压、温度与互连线条件 |
 | Toggle Rate | 翻转率 | — | 信号翻转的频繁程度，用来估算功耗 |
 | Tool Command Language | Tcl 语言 | Tcl | EDA 工具普遍支持的脚本语言 |
+| Top-Down Design | 自顶向下设计 | — | 先确定系统规格与架构，再逐层细化到模块和电路的方法 |
 | Total Negative Slack | 总负时序裕量 | TNS | 所有违例路径的负 slack 总和 |
 | Transistor | 晶体管 | — | 用一个端子的电压或电流控制另外两端电流的半导体器件 |
 | Transition Fault | 跳变故障 | — | 信号在一个时钟周期内来不及改变的故障模型 |
@@ -543,6 +560,7 @@
 | Wafer Fabrication | 晶圆制造 | — | 在晶圆上反复进行沉积、光刻、刻蚀等步骤，做出电路的过程 |
 | Wafer Inspection | 晶圆检测 | — | 制造过程中检查晶圆表面缺陷与图形异常的步骤 |
 | Wafer-Level Packaging | 晶圆级封装 | WLP | 在晶圆切割之前就完成大部分封装步骤的技术 |
+| Wafer Lot | 晶圆批次 | Lot | 一起投入生产、经历相同工艺步骤的一组晶圆，通常为 25 片 |
 | Wafer Test | 晶圆测试 | CP；中测 | 封装之前直接在晶圆上测试每颗裸片的步骤 |
 | Wafer Thinning | 晶圆减薄 | — | 从背面把晶圆磨薄，以便封装或堆叠的工艺 |
 | Waiver | 豁免 | waive | 经过分析与核准、刻意不修正的违例 |
